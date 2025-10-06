@@ -1,0 +1,8 @@
+# SysMonitor-Pro log file
+# Logs will be appended here
+[2025-10-05 17:50:15] [INFO] Starting SysMonitor run
+[2025-10-05 17:50:22] [INFO] run_system_monitor completed
+[2025-10-05 17:50:22] [ERROR] run_process_manager failed
+[2025-10-05 17:50:22] [ERROR] run_service_checker failed
+[2025-10-05 17:50:47] [INFO] run_network_utils completed
+[2025-10-05 17:50:47] [INFO] Report generated: /Users/adilradidi/Desktop/SysMonitor-Pro/reports/system_report_20251005_175015.html
